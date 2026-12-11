@@ -264,7 +264,7 @@ One row per paper. Read a paper at `papers/<ID>.json`. The descriptions are poin
 | NoNumber-2026-11-03-122 | 2026-11-03 | Court | Hearing set December 16 before Alston on twelve motions |  | 0 |  |
 | NoNumber-2026-11-05-123 | 2026-11-05 | Court | December 16 hearing terminated; motions decided on papers |  | 0 |  |
 
-## Drafted November 7–9, 2026, not yet submitted
+## Drafted November 7 – December 11, 2026, not yet submitted
 
 | ID | Date | Filed by | What it is | Pages | Words | Decided by |
 |---|---|---|---|---|---|---|
@@ -291,6 +291,11 @@ One row per paper. Read a paper at `papers/<ID>.json`. The descriptions are poin
 | DRAFT-ADMIN-5 | 2026-11-07 | Plaintiff | Proposed Order 4B (alternative referral): Asks fixed briefing and decision dates for both applications | 5 | 1125 |  |
 | DRAFT-ADMIN-6 | 2026-11-07 | Plaintiff | Proposed Order 4C (interim submissions): Asks fixed briefing and decision dates for both applications | 2 | 425 |  |
 | DRAFT-ADMIN-7 | 2026-11-07 | Plaintiff | Notice Of Waiver Of Oral Argument: Asks fixed briefing and decision dates for both applications | 4 | 561 |  |
+| DRAFT-PROMPT-1 | 2026-12-11 | Plaintiff | Motion: Asks prompt decision of the pending motions and Rule 72(a) objections | 6 | 862 |  |
+| DRAFT-PROMPT-2 | 2026-12-11 | Plaintiff | Memorandum In Support: Asks prompt decision of the pending motions and Rule 72(a) objections | 11 | 2556 |  |
+| DRAFT-PROMPT-3 | 2026-12-11 | Plaintiff | Declaration: Asks prompt decision of the pending motions and Rule 72(a) objections | 4 | 641 |  |
+| DRAFT-PROMPT-4 | 2026-12-11 | Plaintiff | Notice Of Waiver Of Oral Argument: Asks prompt decision of the pending motions and Rule 72(a) objections | 5 | 449 |  |
+| DRAFT-PROMPT-5 | 2026-12-11 | Plaintiff | Proposed Order: Asks prompt decision of the pending motions and Rule 72(a) objections | 4 | 394 |  |
 | DRAFT-REPLY-133 | 2026-11-09 | Plaintiff | Reply In Support: Answers NCMEC and Hall's opposition (ECF 136) to the settlement conference motion (ECF 133) | 6 | 900 |  |
 | DRAFT-REPLY-133-DECL | 2026-11-09 | Plaintiff | Declaration: Plaintiff's sworn account of the July 31 settlement proposals, supporting the reply on ECF 133 | 3 | 288 |  |
 
