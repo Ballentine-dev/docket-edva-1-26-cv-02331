@@ -2700,6 +2700,56 @@
 "decided_by": null
 },
 {
+"id": "DRAFT-PROMPT-1",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Motion: Asks prompt decision of the pending motions and Rule 72(a) objections",
+"page_count": 6,
+"words": 862,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-PROMPT-2",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Memorandum In Support: Asks prompt decision of the pending motions and Rule 72(a) objections",
+"page_count": 11,
+"words": 2556,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-PROMPT-3",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Declaration: Asks prompt decision of the pending motions and Rule 72(a) objections",
+"page_count": 4,
+"words": 641,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-PROMPT-4",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Notice Of Waiver Of Oral Argument: Asks prompt decision of the pending motions and Rule 72(a) objections",
+"page_count": 5,
+"words": 449,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-PROMPT-5",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Proposed Order: Asks prompt decision of the pending motions and Rule 72(a) objections",
+"page_count": 4,
+"words": 394,
+"text": true,
+"decided_by": null
+},
+{
 "id": "DRAFT-REPLY-133",
 "date": "2026-11-09",
 "filed_by": "Plaintiff",
