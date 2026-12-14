@@ -152,6 +152,14 @@ One row per paper. Read a paper at `papers/<ID>.json`. The descriptions are poin
 | ECF-0144 | 2026-11-16 | Meta | Meta opposes reconsideration motions ECF 118 and 120 |  | 0 |  |
 | ECF-0145 | 2026-11-16 | Meta | Meta opposes leave to file the second amended complaint | 6 | 1536 |  |
 | ECF-0146 | 2026-11-16 | Meta | Meta opposes the settlement conference referral, adopts NCMEC's opposition | 3 | 442 |  |
+| ECF-0147 | 2026-11-17 | Court | Order granting ECF 141; Offer of Resolution deemed filed |  | 0 |  |
+| ECF-0148 | 2026-11-17 | Plaintiff | Plaintiff's Offer of Resolution, deemed filed by ECF 147 | 7 | 1088 |  |
+| ECF-0149 | 2026-11-16 | Plaintiff | Plaintiff's reply supporting the settlement conference referral | 7 | 1165 |  |
+| ECF-0150 | 2026-11-16 | Plaintiff | Declaration supporting the reply on the settlement conference | 3 | 285 |  |
+| ECF-0151 | 2026-12-11 | Court | Fitzpatrick denies twelve Plaintiff motions, grants ECF 76 and 137 | 3 | 766 |  |
+| ECF-0152 | 2026-12-11 | Plaintiff | Asks prompt decision of pending motions and Rule 72(a) objections | 6 | 931 |  |
+| ECF-0153 | 2026-12-11 | Plaintiff | Memorandum supporting prompt decision of the pending motions | 11 | 2710 |  |
+| ECF-0154 | 2026-12-11 | Plaintiff | Plaintiff waives oral argument on ECF 152 | 5 | 505 |  |
 
 ## Attachments
 
@@ -242,6 +250,8 @@ One row per paper. Read a paper at `papers/<ID>.json`. The descriptions are poin
 | ECF-0133-01 | 2026-11-02 | Plaintiff | Attachment 1 to ECF 133: Proposed Order | 4 | 317 |  |
 | ECF-0141-01 | 2026-11-16 | Plaintiff | Attachment 1 to ECF 141: Offer of Resolution | 7 | 989 |  |
 | ECF-0141-02 | 2026-11-16 | Plaintiff | Attachment 2 to ECF 141: Proposed Order | 4 | 288 |  |
+| ECF-0152-01 | 2026-12-11 | Plaintiff | Attachment 1 to ECF 152: Declaration | 4 | 690 |  |
+| ECF-0152-02 | 2026-12-11 | Plaintiff | Attachment 2 to ECF 152: Proposed Order | 4 | 441 |  |
 
 ## Docket rows without a number
 
@@ -291,13 +301,6 @@ One row per paper. Read a paper at `papers/<ID>.json`. The descriptions are poin
 | DRAFT-ADMIN-5 | 2026-11-07 | Plaintiff | Proposed Order 4B (alternative referral): Asks fixed briefing and decision dates for both applications | 5 | 1125 |  |
 | DRAFT-ADMIN-6 | 2026-11-07 | Plaintiff | Proposed Order 4C (interim submissions): Asks fixed briefing and decision dates for both applications | 2 | 425 |  |
 | DRAFT-ADMIN-7 | 2026-11-07 | Plaintiff | Notice Of Waiver Of Oral Argument: Asks fixed briefing and decision dates for both applications | 4 | 561 |  |
-| DRAFT-PROMPT-1 | 2026-12-11 | Plaintiff | Motion: Asks prompt decision of the pending motions and Rule 72(a) objections | 6 | 862 |  |
-| DRAFT-PROMPT-2 | 2026-12-11 | Plaintiff | Memorandum In Support: Asks prompt decision of the pending motions and Rule 72(a) objections | 11 | 2556 |  |
-| DRAFT-PROMPT-3 | 2026-12-11 | Plaintiff | Declaration: Asks prompt decision of the pending motions and Rule 72(a) objections | 4 | 641 |  |
-| DRAFT-PROMPT-4 | 2026-12-11 | Plaintiff | Notice Of Waiver Of Oral Argument: Asks prompt decision of the pending motions and Rule 72(a) objections | 5 | 449 |  |
-| DRAFT-PROMPT-5 | 2026-12-11 | Plaintiff | Proposed Order: Asks prompt decision of the pending motions and Rule 72(a) objections | 4 | 394 |  |
-| DRAFT-REPLY-133 | 2026-11-09 | Plaintiff | Reply In Support: Answers NCMEC and Hall's opposition (ECF 136) to the settlement conference motion (ECF 133) | 6 | 900 |  |
-| DRAFT-REPLY-133-DECL | 2026-11-09 | Plaintiff | Declaration: Plaintiff's sworn account of the July 31 settlement proposals, supporting the reply on ECF 133 | 3 | 288 |  |
 
 ## Complaints by paragraph
 

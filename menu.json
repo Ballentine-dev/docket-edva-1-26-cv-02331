@@ -2310,6 +2310,106 @@
 "decided_by": null
 },
 {
+"id": "ECF-0147",
+"date": "2026-11-17",
+"filed_by": "Court",
+"description": "Order granting ECF 141; Offer of Resolution deemed filed",
+"page_count": null,
+"words": 0,
+"text": false,
+"decided_by": null
+},
+{
+"id": "ECF-0148",
+"date": "2026-11-17",
+"filed_by": "Plaintiff",
+"description": "Plaintiff's Offer of Resolution, deemed filed by ECF 147",
+"page_count": 7,
+"words": 1088,
+"text": true,
+"decided_by": null
+},
+{
+"id": "ECF-0149",
+"date": "2026-11-16",
+"filed_by": "Plaintiff",
+"description": "Plaintiff's reply supporting the settlement conference referral",
+"page_count": 7,
+"words": 1165,
+"text": true,
+"decided_by": null
+},
+{
+"id": "ECF-0150",
+"date": "2026-11-16",
+"filed_by": "Plaintiff",
+"description": "Declaration supporting the reply on the settlement conference",
+"page_count": 3,
+"words": 285,
+"text": true,
+"decided_by": null
+},
+{
+"id": "ECF-0151",
+"date": "2026-12-11",
+"filed_by": "Court",
+"description": "Fitzpatrick denies twelve Plaintiff motions, grants ECF 76 and 137",
+"page_count": 3,
+"words": 766,
+"text": true,
+"decided_by": null
+},
+{
+"id": "ECF-0152-01",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Attachment 1 to ECF 152: Declaration",
+"page_count": 4,
+"words": 690,
+"text": true,
+"decided_by": null
+},
+{
+"id": "ECF-0152-02",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Attachment 2 to ECF 152: Proposed Order",
+"page_count": 4,
+"words": 441,
+"text": true,
+"decided_by": null
+},
+{
+"id": "ECF-0152",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Asks prompt decision of pending motions and Rule 72(a) objections",
+"page_count": 6,
+"words": 931,
+"text": true,
+"decided_by": null
+},
+{
+"id": "ECF-0153",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Memorandum supporting prompt decision of the pending motions",
+"page_count": 11,
+"words": 2710,
+"text": true,
+"decided_by": null
+},
+{
+"id": "ECF-0154",
+"date": "2026-12-11",
+"filed_by": "Plaintiff",
+"description": "Plaintiff waives oral argument on ECF 152",
+"page_count": 5,
+"words": 505,
+"text": true,
+"decided_by": null
+},
+{
 "id": "NoNumber-2026-08-06-112",
 "date": "2026-08-06",
 "filed_by": "Court",
@@ -2696,76 +2796,6 @@
 "description": "Notice Of Waiver Of Oral Argument: Asks fixed briefing and decision dates for both applications",
 "page_count": 4,
 "words": 561,
-"text": true,
-"decided_by": null
-},
-{
-"id": "DRAFT-PROMPT-1",
-"date": "2026-12-11",
-"filed_by": "Plaintiff",
-"description": "Motion: Asks prompt decision of the pending motions and Rule 72(a) objections",
-"page_count": 6,
-"words": 862,
-"text": true,
-"decided_by": null
-},
-{
-"id": "DRAFT-PROMPT-2",
-"date": "2026-12-11",
-"filed_by": "Plaintiff",
-"description": "Memorandum In Support: Asks prompt decision of the pending motions and Rule 72(a) objections",
-"page_count": 11,
-"words": 2556,
-"text": true,
-"decided_by": null
-},
-{
-"id": "DRAFT-PROMPT-3",
-"date": "2026-12-11",
-"filed_by": "Plaintiff",
-"description": "Declaration: Asks prompt decision of the pending motions and Rule 72(a) objections",
-"page_count": 4,
-"words": 641,
-"text": true,
-"decided_by": null
-},
-{
-"id": "DRAFT-PROMPT-4",
-"date": "2026-12-11",
-"filed_by": "Plaintiff",
-"description": "Notice Of Waiver Of Oral Argument: Asks prompt decision of the pending motions and Rule 72(a) objections",
-"page_count": 5,
-"words": 449,
-"text": true,
-"decided_by": null
-},
-{
-"id": "DRAFT-PROMPT-5",
-"date": "2026-12-11",
-"filed_by": "Plaintiff",
-"description": "Proposed Order: Asks prompt decision of the pending motions and Rule 72(a) objections",
-"page_count": 4,
-"words": 394,
-"text": true,
-"decided_by": null
-},
-{
-"id": "DRAFT-REPLY-133",
-"date": "2026-11-09",
-"filed_by": "Plaintiff",
-"description": "Reply In Support: Answers NCMEC and Hall's opposition (ECF 136) to the settlement conference motion (ECF 133)",
-"page_count": 6,
-"words": 900,
-"text": true,
-"decided_by": null
-},
-{
-"id": "DRAFT-REPLY-133-DECL",
-"date": "2026-11-09",
-"filed_by": "Plaintiff",
-"description": "Declaration: Plaintiff's sworn account of the July 31 settlement proposals, supporting the reply on ECF 133",
-"page_count": 3,
-"words": 288,
 "text": true,
 "decided_by": null
 }
