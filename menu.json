@@ -2798,5 +2798,105 @@
 "words": 561,
 "text": true,
 "decided_by": null
+},
+{
+"id": "DRAFT-DISQ-1",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Motion: Asks disqualification of Magistrate Judge Fitzpatrick under § 455(a)",
+"page_count": 7,
+"words": 1259,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-DISQ-2",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Memorandum In Support: Asks disqualification of Magistrate Judge Fitzpatrick under § 455(a)",
+"page_count": 11,
+"words": 2493,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-DISQ-3",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Proposed Order A: Asks disqualification of Magistrate Judge Fitzpatrick under § 455(a)",
+"page_count": 4,
+"words": 321,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-DISQ-4",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Proposed Order B: Asks disqualification of Magistrate Judge Fitzpatrick under § 455(a)",
+"page_count": 4,
+"words": 327,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-DISQ-5",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Notice Of Waiver Of Oral Argument: Asks disqualification of Magistrate Judge Fitzpatrick under § 455(a)",
+"page_count": 5,
+"words": 448,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-SUPP72-1",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Motion: Asks leave to supplement Rule 72(a) objections to ECF 151",
+"page_count": 6,
+"words": 983,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-SUPP72-2",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Memorandum In Support: Asks leave to supplement Rule 72(a) objections to ECF 151",
+"page_count": 5,
+"words": 748,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-SUPP72-3",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Exhibit A (proposed supplement): Asks leave to supplement Rule 72(a) objections to ECF 151",
+"page_count": 7,
+"words": 1465,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-SUPP72-4",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Proposed Order: Asks leave to supplement Rule 72(a) objections to ECF 151",
+"page_count": 4,
+"words": 363,
+"text": true,
+"decided_by": null
+},
+{
+"id": "DRAFT-SUPP72-5",
+"date": "2026-12-15",
+"filed_by": "Plaintiff",
+"description": "Notice Of Waiver Of Oral Argument: Asks leave to supplement Rule 72(a) objections to ECF 151",
+"page_count": 5,
+"words": 458,
+"text": true,
+"decided_by": null
 }
 ]
