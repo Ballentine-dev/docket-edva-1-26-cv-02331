@@ -274,7 +274,7 @@ One row per paper. Read a paper at `papers/<ID>.json`. The descriptions are poin
 | NoNumber-2026-11-03-122 | 2026-11-03 | Court | Hearing set December 16 before Alston on twelve motions |  | 0 |  |
 | NoNumber-2026-11-05-123 | 2026-11-05 | Court | December 16 hearing terminated; motions decided on papers |  | 0 |  |
 
-## Drafted November 7 – December 15, 2026, not yet submitted
+## Drafted November 7–9, 2026, not yet submitted
 
 | ID | Date | Filed by | What it is | Pages | Words | Decided by |
 |---|---|---|---|---|---|---|
@@ -301,6 +301,15 @@ One row per paper. Read a paper at `papers/<ID>.json`. The descriptions are poin
 | DRAFT-ADMIN-5 | 2026-11-07 | Plaintiff | Proposed Order 4B (alternative referral): Asks fixed briefing and decision dates for both applications | 5 | 1125 |  |
 | DRAFT-ADMIN-6 | 2026-11-07 | Plaintiff | Proposed Order 4C (interim submissions): Asks fixed briefing and decision dates for both applications | 2 | 425 |  |
 | DRAFT-ADMIN-7 | 2026-11-07 | Plaintiff | Notice Of Waiver Of Oral Argument: Asks fixed briefing and decision dates for both applications | 4 | 561 |  |
+
+## Submitted December 14–15, 2026; docketed, ECF numbers to follow
+
+| ID | Date | Filed by | What it is | Pages | Words | Decided by |
+|---|---|---|---|---|---|---|
+| DRAFT-OBJ72-1 | 2026-12-14 | Plaintiff | Motion: Objects under Rule 72(a) to ECF 151, the December 11 order | 10 | 2050 |  |
+| DRAFT-OBJ72-2 | 2026-12-14 | Plaintiff | Memorandum In Support: Objects under Rule 72(a) to ECF 151, the December 11 order | 23 | 6659 |  |
+| DRAFT-OBJ72-3 | 2026-12-14 | Plaintiff | Proposed Order: Objects under Rule 72(a) to ECF 151, the December 11 order | 6 | 1032 |  |
+| DRAFT-OBJ72-4 | 2026-12-14 | Plaintiff | Notice Of Waiver Of Oral Argument: Objects under Rule 72(a) to ECF 151, the December 11 order | 5 | 454 |  |
 | DRAFT-DISQ-1 | 2026-12-15 | Plaintiff | Motion: Asks disqualification of Magistrate Judge Fitzpatrick under § 455(a) | 7 | 1259 |  |
 | DRAFT-DISQ-2 | 2026-12-15 | Plaintiff | Memorandum In Support: Asks disqualification of Magistrate Judge Fitzpatrick under § 455(a) | 11 | 2493 |  |
 | DRAFT-DISQ-3 | 2026-12-15 | Plaintiff | Proposed Order A: Asks disqualification of Magistrate Judge Fitzpatrick under § 455(a) | 4 | 321 |  |
